@@ -210,9 +210,8 @@ The repository includes a Render blueprint (`render.yaml`) and Vercel configurat
 
 Add the real URLs after deployment; no public deployment is currently configured by this project setup.
 
-- Frontend: `https://<your-vercel-project>.vercel.app`
-- API health: `https://<your-render-service>.onrender.com/api/health`
-- Source repository: `<your GitHub repository URL>`
+- Website: https://spend-wise-six-beta.vercel.app/
+- Source repository: 
 
 ## Known limitations
 
