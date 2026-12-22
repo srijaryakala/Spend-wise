@@ -211,7 +211,7 @@ The repository includes a Render blueprint (`render.yaml`) and Vercel configurat
 Add the real URLs after deployment; no public deployment is currently configured by this project setup.
 
 - Website: https://spend-wise-six-beta.vercel.app/
-- Source repository: 
+- Source repository: https://github.com/srijaryakala/Spend-wise
 
 ## Known limitations
 
